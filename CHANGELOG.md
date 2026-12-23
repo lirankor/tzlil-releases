@@ -1,9 +1,9 @@
 # Changelog
 
 What changed in each version of Tzlil. The app shows the newest entry when it offers an update ("What's new").
-Versions follow [semver](https://semver.org/); dates are UTC.
+Version numbers: **X.0.0** a major change, **0.X.0** new features, **0.0.X** fixes only. Dates are UTC.
 
-## Coming in the next version
+## 0.2.0 – 2026-12-23
 
 ### New
 - **Put callers through to you.** Tzlil can connect a caller to your phone, with two ways to do it:
@@ -28,6 +28,9 @@ Versions follow [semver](https://semver.org/); dates are UTC.
   notification and a banner ("Update now", "Later", "Skip this version"). Settings → About sets automatic, notify
   only, or off. Tzlil never updates during a call, and every update is signed.
 - **Restart engine.** A line you just added can start without quitting the app.
+
+### Fixed
+- **First start.** A fresh install could stop while downloading the speech models ("HTTP 404"). It now completes.
 
 ### Improved
 - **Start-up screen.** An ordinary start shows a calm splash. The step-by-step setup screen only appears when the voice
