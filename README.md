@@ -16,7 +16,7 @@ decision, and puts the call through to you when you want to take it.
 
 <a href="https://github.com/lirankor/tzlil-releases/releases/latest"><img src="assets/btn-all.svg" alt="All downloads" height="64"></a>
 
-<sub>Also available: <a href="https://github.com/lirankor/tzlil-releases/releases/latest/download/Tzlil-linux-x64.deb">Linux .deb</a> · <a href="https://github.com/lirankor/tzlil-releases/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a></sub>
+<sub>Also available: <a href="https://github.com/lirankor/tzlil-releases/releases/latest/download/Tzlil-linux-x64.deb">Linux .deb</a> · <a href="https://github.com/lirankor/tzlil-releases/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a> · <a href="#use-it-from-claude-code">agent skill</a></sub>
 
 <br><br>
 
@@ -103,6 +103,22 @@ decision, and puts the call through to you when you want to take it.
 
 **You need:** a Mac with Apple Silicon or a 64-bit Linux PC, several GB of free disk space for the speech models, an API key for the brain
 you choose, and a SIP phone account for real calls (the test line works without one).
+
+## Use it from Claude Code
+
+Tzlil comes with an agent skill, so you can ask Claude Code to make a call for you ("call the dentist and move my
+appointment to Thursday morning"). Claude Code works out what the call needs, shows you exactly what the phone agent
+will know, waits for your yes, places the call through Tzlil, answers the agent's questions with you during the call,
+and reports the outcome and transcript.
+
+```
+/plugin marketplace add lirankor/tzlil-releases
+/plugin install tzlil@tzlil
+```
+
+Or copy the [`skill/tzlil`](skill/tzlil) folder to `~/.claude/skills/tzlil/`. The skill uses the `tzlil` command,
+which the app installs at `~/.tzlil/runtime/bin/tzlil`; put that folder on your `PATH`
+(`export PATH="$HOME/.tzlil/runtime/bin:$PATH"`), and keep Tzlil running. See [skill/tzlil/SKILL.md](skill/tzlil/SKILL.md) for what it does.
 
 ## Updates
 

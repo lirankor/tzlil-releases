@@ -1,0 +1,14 @@
+{
+  "name": "tzlil",
+  "description": "Tzlil: a local AI phone assistant that places calls for you",
+  "owner": {
+    "name": "Liran Koren"
+  },
+  "plugins": [
+    {
+      "name": "tzlil",
+      "source": "./skill",
+      "description": "Let Claude Code place real phone calls (German, English or Hebrew) through Tzlil on your own computer: it builds a need-to-know brief, asks you to confirm, handles questions during the call and reports back."
+    }
+  ]
+}
