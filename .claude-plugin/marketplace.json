@@ -8,7 +8,7 @@
     {
       "name": "tzlil",
       "source": "./skill",
-      "description": "Let Claude Code place real phone calls (German, English or Hebrew) through Tzlil on your own computer: it builds a need-to-know brief, asks you to confirm, handles questions during the call and reports back."
+      "description": "Let Claude Code place real phone calls through Tzlil on your own machine, in German, English or Hebrew (chosen per call): it builds a need-to-know brief, asks you to confirm, handles questions during the call, can follow it live and reports back. It also reads your call history and voicemail and manages your number lists when you ask."
     }
   ]
 }

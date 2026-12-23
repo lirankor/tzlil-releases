@@ -1,6 +1,6 @@
 {
   "name": "tzlil",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Claude Code places real phone calls for you (German, English or Hebrew) through Tzlil, the local AI phone assistant, then reports the outcome and transcript.",
   "author": {
     "name": "Liran Koren"

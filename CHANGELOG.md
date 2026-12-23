@@ -28,6 +28,10 @@ Version numbers: **X.0.0** a major change, **0.X.0** new features, **0.0.X** fix
   notification and a banner ("Update now", "Later", "Skip this version"). Settings → About sets automatic, notify
   only, or off. Tzlil never updates during a call, and every update is signed.
 - **Restart engine.** A line you just added can start without quitting the app.
+- **Agent skill for Claude Code**, covering every `tzlil` command:
+  - `tzlil follow` lets an agent watch a call live, line by line, and answer the phone agent's questions straight away.
+  - Voicemail can be read, marked as heard and deleted from the command line.
+  - Number lists can be managed on request.
 
 ### Fixed
 - **First start.** A fresh install could stop while downloading the speech models ("HTTP 404"). It now completes.
