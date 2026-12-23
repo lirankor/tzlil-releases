@@ -15,8 +15,10 @@ decision, and puts the call through to you when you want to take it.
 <a href="https://github.com/lirankor/tzlil-releases/releases/latest/download/Tzlil-linux-x64.AppImage"><img src="assets/btn-linux.svg" alt="Download for Linux (x64 AppImage)" height="64"></a>
 
 <a href="https://github.com/lirankor/tzlil-releases/releases/latest"><img src="assets/btn-all.svg" alt="All downloads" height="64"></a>
+&nbsp;
+<a href="#use-it-from-claude-code"><img src="assets/btn-skill.svg" alt="Agent skill: let Claude Code make calls" height="64"></a>
 
-<sub>Also available: <a href="https://github.com/lirankor/tzlil-releases/releases/latest/download/Tzlil-linux-x64.deb">Linux .deb</a> · <a href="https://github.com/lirankor/tzlil-releases/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a> · <a href="#use-it-from-claude-code">agent skill</a></sub>
+<sub>Also available: <a href="https://github.com/lirankor/tzlil-releases/releases/latest/download/Tzlil-linux-x64.deb">Linux .deb</a> · <a href="https://github.com/lirankor/tzlil-releases/releases">all versions</a> · <a href="CHANGELOG.md">what's new</a></sub>
 
 <br><br>
 
